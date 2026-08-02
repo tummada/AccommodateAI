@@ -41,7 +41,7 @@
     "jose": "^5.10.0",
     "jsdom": "^29.1.1",
     "msw": "^2.14.3",
-    "postcss": "^8.5.14",
+    "postcss": "^8.5.18",
     "postgres": "^3.4.5",
     "tailwindcss": "^4.2.4",
     "tailwindcss-animate": "^1.0.7",
